@@ -2,11 +2,12 @@
 参照版本3.8
 
 `
-2. Using the Python Interpreter
+    2. Using the Python Interpreter
 2.1. Invoking the Interpreter
 The Python interpreter is usually installed as /usr/local/bin/python3.8 on those machines where it is available; putting /usr/local/bin in your Unix shell’s search path makes it possible to start it by typing the command:
 
 > python3.8
+
 to the shell. 1 Since the choice of the directory where the interpreter lives is an installation option, other places are possible; check with your local Python guru or system administrator. (E.g., /usr/local/python is a popular alternative location.)
 `
 安装好的python可执行文件就是python intercepter(解释器)，将python添加到环境变量中就可以在命令行直接输入python。
