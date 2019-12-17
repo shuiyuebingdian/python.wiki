@@ -49,3 +49,16 @@ Continuation lines are needed when entering a multi-line construct. As an exampl
 执行python命令后，python解释器就处于交互模式。  
 这种模式下有两种提示符，一种是primary prompt主要的提示符(三个大于号`>>>`),它用来提示输入下一行命令。这样的一行输入完成之后就会被认为是一条语句，回车之后就会执行该语句  
 如果要输入的是多行的命令，像if语句这种，输入回车之后会出现一种secondary prompt辅助提示符(三个点`...`)，用户可以继续输入语句，整个语句完成之后以空行结束回车
+
+## 3.2. First Steps Towards Programming  
+`The while loop executes as long as the condition (here: a < 10) remains true.`  
+`In Python, like in C, any non-zero integer value is true; zero is false. `  
+`The condition may also be a string or list value, in fact any sequence;`   
+`anything with a non-zero length is true, empty sequences are false.`   
+`The test used in the example is a simple comparison. `  
+`The standard comparison operators are written the same as in C: `  
+`< (less than), > (greater than), == (equal to), <= (less than or equal to), `  
+`>= (greater than or equal to) and != (not equal to).`  
+while后面的条件可以是比较表达式，也可以是整数，字符串和集合  
+0为false， 非0为true。长度为0的空集合或字符串为false，长度非0为true  
+
